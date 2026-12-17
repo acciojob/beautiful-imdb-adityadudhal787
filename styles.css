@@ -1,2 +1,18 @@
 
 /* Your CSS Code here. */
+.moviePic {
+	height: 450px;
+	width: 300px;
+	opacity: 0.9;
+	display: block;
+	margin: 20px auto;
+}
+
+.movieDetail {
+	position: relative;
+	top: 20px;
+	width: 80%;
+	text-align: center;
+	font-size: 18px;
+	margin: auto;
+}
